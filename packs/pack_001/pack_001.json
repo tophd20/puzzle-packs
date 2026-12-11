@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "pack_001",
+  "version": 1,
+  "title": "Starter Pack",
+  "subtitle": "Sunlit studio studies & curated AI scenes",
+  "accentColor": "#B46A3E",
+  "coverImageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/cover.jpg",
+  "costCoins": 1000,
+  "isStarterUnlocked": true,
+  "puzzles": [
+    {
+      "id": "pack_001_puzzle_01",
+      "title": "Amber Conservatory",
+      "subtitle": "Starter Pack • #1",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/01.jpg",
+      "artSeed": 10001,
+      "artPaletteIndex": 0
+    },
+    {
+      "id": "pack_001_puzzle_02",
+      "title": "Lantern Canal at Dusk",
+      "subtitle": "Starter Pack • #2",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/02.jpg",
+      "artSeed": 10002,
+      "artPaletteIndex": 1
+    },
+    {
+      "id": "pack_001_puzzle_03",
+      "title": "Porcelain Espresso Terrace",
+      "subtitle": "Starter Pack • #3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/03.jpg",
+      "artSeed": 10003,
+      "artPaletteIndex": 2
+    },
+    {
+      "id": "pack_001_puzzle_04",
+      "title": "Amber Conservatory",
+      "subtitle": "Starter Pack • #1",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/04.jpg",
+      "artSeed": 10001,
+      "artPaletteIndex": 0
+    },
+    {
+      "id": "pack_001_puzzle_05",
+      "title": "Lantern Canal at Dusk",
+      "subtitle": "Starter Pack • #2",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/05.jpg",
+      "artSeed": 10002,
+      "artPaletteIndex": 1
+    },
+    {
+      "id": "pack_001_puzzle_06",
+      "title": "Porcelain Espresso Terrace",
+      "subtitle": "Starter Pack • #3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/06.jpg",
+      "artSeed": 10003,
+      "artPaletteIndex": 2
+    },
+    {
+      "id": "pack_001_puzzle_07",
+      "title": "Amber Conservatory",
+      "subtitle": "Starter Pack • #1",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/07.jpg",
+      "artSeed": 10001,
+      "artPaletteIndex": 0
+    },
+    {
+      "id": "pack_001_puzzle_08",
+      "title": "Lantern Canal at Dusk",
+      "subtitle": "Starter Pack • #2",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/08.jpg",
+      "artSeed": 10002,
+      "artPaletteIndex": 1
+    },
+    {
+      "id": "pack_001_puzzle_09",
+      "title": "Porcelain Espresso Terrace",
+      "subtitle": "Starter Pack • #3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/09.jpg",
+      "artSeed": 10003,
+      "artPaletteIndex": 2
+    },
+    {
+      "id": "pack_001_puzzle_10",
+      "title": "Amber Conservatory",
+      "subtitle": "Starter Pack • #1",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/10.jpg",
+      "artSeed": 10001,
+      "artPaletteIndex": 0
+    },
+    {
+      "id": "pack_001_puzzle_11",
+      "title": "Lantern Canal at Dusk",
+      "subtitle": "Starter Pack • #2",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/11.jpg",
+      "artSeed": 10002,
+      "artPaletteIndex": 1
+    },
+    {
+      "id": "pack_001_puzzle_12",
+      "title": "Porcelain Espresso Terrace",
+      "subtitle": "Starter Pack • #3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/12.jpg",
+      "artSeed": 10003,
+      "artPaletteIndex": 2
+    }
+  ]
+}
