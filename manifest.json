@@ -6,6 +6,12 @@
       "title": "Forest Pack",
       "version": 1,
       "url": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/pack_001.json"
+    },
+    {
+      "id": "pack_002",
+      "title": "Botanical Atelier",
+      "version": 1,
+      "url": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/pack_002.json"
     }
   ]
 }

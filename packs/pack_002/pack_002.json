@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "pack_002",
+  "version": 1,
+  "title": "Botanical Atelier",
+  "subtitle": "Sunlit conservatories & hand-thrown pottery",
+  "accentColor": "#B46A3E",
+  "coverImageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/cover.jpg",
+  "costCoins": 0,
+  "isStarterUnlocked": true,
+  "puzzles": [
+    {
+      "id": "pack_002_puzzle_01",
+      "title": "Botanical Relief Tiles",
+      "subtitle": "Botanical Atelier • #1",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/01.jpg",
+      "artSeed": 20001,
+      "artPaletteIndex": 0
+    },
+    {
+      "id": "pack_002_puzzle_02",
+      "title": "Morning Window Sill",
+      "subtitle": "Botanical Atelier • #2",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/02.jpg",
+      "artSeed": 20002,
+      "artPaletteIndex": 1
+    },
+    {
+      "id": "pack_002_puzzle_03",
+      "title": "Artisan Flower Market",
+      "subtitle": "Botanical Atelier • #3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/03.jpg",
+      "artSeed": 20003,
+      "artPaletteIndex": 2
+    },
+    {
+      "id": "pack_002_puzzle_04",
+      "title": "Ikebana Stoneware Bowls",
+      "subtitle": "Botanical Atelier • #4",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/04.jpg",
+      "artSeed": 20004,
+      "artPaletteIndex": 3
+    },
+    {
+      "id": "pack_002_puzzle_05",
+      "title": "Sunlit Greenhouse Steps",
+      "subtitle": "Botanical Atelier • #5",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/05.jpg",
+      "artSeed": 20005,
+      "artPaletteIndex": 4
+    },
+    {
+      "id": "pack_002_puzzle_06",
+      "title": "Terracotta Courtyard Wall",
+      "subtitle": "Botanical Atelier • #6",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/06.jpg",
+      "artSeed": 20006,
+      "artPaletteIndex": 5
+    },
+    {
+      "id": "pack_002_puzzle_07",
+      "title": "Walled Garden Fountain",
+      "subtitle": "Botanical Atelier • #7",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/07.jpg",
+      "artSeed": 20007,
+      "artPaletteIndex": 6
+    },
+    {
+      "id": "pack_002_puzzle_08",
+      "title": "Kintsugi & Autumn Pansies",
+      "subtitle": "Botanical Atelier • #8",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/08.jpg",
+      "artSeed": 20008,
+      "artPaletteIndex": 7
+    },
+    {
+      "id": "pack_002_puzzle_09",
+      "title": "Sunlit Pottery Studio",
+      "subtitle": "Botanical Atelier • #9",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/09.jpg",
+      "artSeed": 20009,
+      "artPaletteIndex": 8
+    },
+    {
+      "id": "pack_002_puzzle_10",
+      "title": "Conservatory Reading Room",
+      "subtitle": "Botanical Atelier • #10",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/10.jpg",
+      "artSeed": 20010,
+      "artPaletteIndex": 9
+    },
+    {
+      "id": "pack_002_puzzle_11",
+      "title": "Glasshouse Mosaic Floor",
+      "subtitle": "Botanical Atelier • #11",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/11.jpg",
+      "artSeed": 20011,
+      "artPaletteIndex": 10
+    },
+    {
+      "id": "pack_002_puzzle_12",
+      "title": "Courtyard Greenhouse",
+      "subtitle": "Botanical Atelier • #12",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/12.jpg",
+      "artSeed": 20012,
+      "artPaletteIndex": 11
+    }
+  ]
+}
