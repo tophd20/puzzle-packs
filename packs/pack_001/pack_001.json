@@ -6,8 +6,8 @@
   "subtitle": "Sunlit studio studies & curated AI scenes",
   "accentColor": "#B46A3E",
   "coverImageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/cover.webp",
-  "costCoins": 1000,
-  "isStarterUnlocked": false,
+  "costCoins": 0,
+  "isStarterUnlocked": true,
   "puzzles": [
     {
       "id": "pack_001_puzzle_01",
