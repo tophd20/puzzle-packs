@@ -7,11 +7,11 @@ Remote content repository for the Android puzzle app. Puzzle packs and images ar
 ## Live CDN Endpoints
 
 * **Manifest URL:**
-  `https://jsdelivr.net`
+  `https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/manifest.json`
 * **Pack JSON Pattern:**
-  `https://jsdelivr.net<pack_id>/<pack_id>.json`
+  `https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/<pack_id>/<pack_id>.json`
 * **Image Asset Pattern:**
-  `https://jsdelivr.net<pack_id>/images/<filename>.webp`
+  `https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/<pack_id>/images/<filename>.webp`
 
 ---
 
