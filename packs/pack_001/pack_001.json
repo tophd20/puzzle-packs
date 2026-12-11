@@ -2,108 +2,108 @@
   "schemaVersion": 1,
   "id": "pack_001",
   "version": 1,
-  "title": "Starter Pack",
+  "title": "Forest Pack",
   "subtitle": "Sunlit studio studies & curated AI scenes",
   "accentColor": "#B46A3E",
-  "coverImageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/cover.jpg",
+  "coverImageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/cover.webp",
   "costCoins": 1000,
-  "isStarterUnlocked": true,
+  "isStarterUnlocked": false,
   "puzzles": [
     {
       "id": "pack_001_puzzle_01",
       "title": "Amber Conservatory",
-      "subtitle": "Starter Pack • #1",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/01.jpg",
+      "subtitle": "Forest Pack • #1",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/01.webp",
       "artSeed": 10001,
       "artPaletteIndex": 0
     },
     {
       "id": "pack_001_puzzle_02",
       "title": "Lantern Canal at Dusk",
-      "subtitle": "Starter Pack • #2",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/02.jpg",
+      "subtitle": "Forest Pack • #2",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/02.webp",
       "artSeed": 10002,
       "artPaletteIndex": 1
     },
     {
       "id": "pack_001_puzzle_03",
       "title": "Porcelain Espresso Terrace",
-      "subtitle": "Starter Pack • #3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/03.jpg",
+      "subtitle": "Forest Pack • #3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/03.webp",
       "artSeed": 10003,
       "artPaletteIndex": 2
     },
     {
       "id": "pack_001_puzzle_04",
       "title": "Amber Conservatory",
-      "subtitle": "Starter Pack • #1",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/04.jpg",
-      "artSeed": 10001,
-      "artPaletteIndex": 0
+      "subtitle": "Forest Pack • #4",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/04.webp",
+      "artSeed": 10004,
+      "artPaletteIndex": 3
     },
     {
       "id": "pack_001_puzzle_05",
       "title": "Lantern Canal at Dusk",
-      "subtitle": "Starter Pack • #2",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/05.jpg",
-      "artSeed": 10002,
-      "artPaletteIndex": 1
+      "subtitle": "Forest Pack • #5",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/05.webp",
+      "artSeed": 10005,
+      "artPaletteIndex": 4
     },
     {
       "id": "pack_001_puzzle_06",
       "title": "Porcelain Espresso Terrace",
-      "subtitle": "Starter Pack • #3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/06.jpg",
-      "artSeed": 10003,
-      "artPaletteIndex": 2
+      "subtitle": "Forest Pack • #6",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/06.webp",
+      "artSeed": 10006,
+      "artPaletteIndex": 5
     },
     {
       "id": "pack_001_puzzle_07",
       "title": "Amber Conservatory",
-      "subtitle": "Starter Pack • #1",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/07.jpg",
-      "artSeed": 10001,
-      "artPaletteIndex": 0
+      "subtitle": "Forest Pack • #7",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/07.webp",
+      "artSeed": 10007,
+      "artPaletteIndex": 6
     },
     {
       "id": "pack_001_puzzle_08",
       "title": "Lantern Canal at Dusk",
-      "subtitle": "Starter Pack • #2",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/08.jpg",
-      "artSeed": 10002,
-      "artPaletteIndex": 1
+      "subtitle": "Forest Pack • #8",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/08.webp",
+      "artSeed": 10008,
+      "artPaletteIndex": 7
     },
     {
       "id": "pack_001_puzzle_09",
       "title": "Porcelain Espresso Terrace",
-      "subtitle": "Starter Pack • #3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/09.jpg",
-      "artSeed": 10003,
-      "artPaletteIndex": 2
+      "subtitle": "Forest Pack • #9",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/09.webp",
+      "artSeed": 10009,
+      "artPaletteIndex": 8
     },
     {
       "id": "pack_001_puzzle_10",
       "title": "Amber Conservatory",
-      "subtitle": "Starter Pack • #1",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/10.jpg",
-      "artSeed": 10001,
-      "artPaletteIndex": 0
+      "subtitle": "Forest Pack • #10",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/10.webp",
+      "artSeed": 10010,
+      "artPaletteIndex": 9
     },
     {
       "id": "pack_001_puzzle_11",
       "title": "Lantern Canal at Dusk",
-      "subtitle": "Starter Pack • #2",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/11.jpg",
-      "artSeed": 10002,
-      "artPaletteIndex": 1
+      "subtitle": "Forest Pack • #11",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/11.webp",
+      "artSeed": 10011,
+      "artPaletteIndex": 10
     },
     {
       "id": "pack_001_puzzle_12",
       "title": "Porcelain Espresso Terrace",
-      "subtitle": "Starter Pack • #3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/12.jpg",
-      "artSeed": 10003,
-      "artPaletteIndex": 2
+      "subtitle": "Forest Pack • #12",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/12.webp",
+      "artSeed": 10012,
+      "artPaletteIndex": 11
     }
   ]
 }
