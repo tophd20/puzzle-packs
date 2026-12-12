@@ -5,7 +5,7 @@
   "title": "Definitely Not Rick and Morty",
   "subtitle": "Sunlit conservatories & hand-thrown pottery",
   "accentColor": "#B46A3E",
-  "coverImageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/cover.jpg",
+  "coverImageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/01.webp",
   "costCoins": 10000,
   "isStarterUnlocked": false,
   "puzzles": [
@@ -13,7 +13,7 @@
       "id": "pack_003_puzzle_01",
       "title": "Interdimensional Street Market",
       "subtitle": "Definitely Not Rick and Morty • #1",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/01.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/01.webp",
       "artSeed": 20001,
       "artPaletteIndex": 0
     },
@@ -21,7 +21,7 @@
       "id": "pack_003_puzzle_02",
       "title": "Alien Swamp",
       "subtitle": "Definitely Not Rick and Morty • #2",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/02.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/02.webp",
       "artSeed": 20002,
       "artPaletteIndex": 1
     },
@@ -29,7 +29,7 @@
       "id": "pack_003_puzzle_03",
       "title": "Containment Facility",
       "subtitle": "Definitely Not Rick and Morty • #3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/03.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/03.webp",
       "artSeed": 20003,
       "artPaletteIndex": 2
     },
@@ -37,7 +37,7 @@
       "id": "pack_003_puzzle_04",
       "title": "Space Diner",
       "subtitle": "Definitely Not Rick and Morty • #4",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/04.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/04.webp",
       "artSeed": 20004,
       "artPaletteIndex": 3
     },
@@ -45,7 +45,7 @@
       "id": "pack_003_puzzle_05",
       "title": "Cosmic Flea Market",
       "subtitle": "Definitely Not Rick and Morty • #5",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/05.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/05.webp",
       "artSeed": 20005,
       "artPaletteIndex": 4
     },
@@ -53,7 +53,7 @@
       "id": "pack_003_puzzle_06",
       "title": "Cosmic Beach",
       "subtitle": "Definitely Not Rick and Morty • #6",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/06.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/06.webp",
       "artSeed": 20006,
       "artPaletteIndex": 5
     },
@@ -61,7 +61,7 @@
       "id": "pack_003_puzzle_07",
       "title": "Crash Landing",
       "subtitle": "Definitely Not Rick and Morty • #7",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/07.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/07.webp",
       "artSeed": 20007,
       "artPaletteIndex": 6
     },
@@ -69,7 +69,7 @@
       "id": "pack_003_puzzle_08",
       "title": "The Citadel",
       "subtitle": "Definitely Not Rick and Morty • #8",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/08.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/08.webp",
       "artSeed": 20008,
       "artPaletteIndex": 7
     },
@@ -77,7 +77,7 @@
       "id": "pack_003_puzzle_09",
       "title": "The Microverse Core",
       "subtitle": "Definitely Not Rick and Morty • #9",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/09.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/09.webp",
       "artSeed": 20009,
       "artPaletteIndex": 8
     },
@@ -85,7 +85,7 @@
       "id": "pack_003_puzzle_10",
       "title": "The Multiverse Rift",
       "subtitle": "Definitely Not Rick and Morty • #10",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/10.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/10.webp",
       "artSeed": 20010,
       "artPaletteIndex": 9
     },
@@ -93,7 +93,7 @@
       "id": "pack_003_puzzle_11",
       "title": "Galactic Junkyard",
       "subtitle": "Definitely Not Rick and Morty • #11",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/11.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/11.webp",
       "artSeed": 20011,
       "artPaletteIndex": 10
     },
@@ -101,7 +101,7 @@
       "id": "pack_003_puzzle_12",
       "title": "The Mad Scientist's Garage",
       "subtitle": "Definitely Not Rick and Morty • #12",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/12.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_003/images/12.webp",
       "artSeed": 20012,
       "artPaletteIndex": 11
     }
