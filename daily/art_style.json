@@ -1,0 +1,42 @@
+[
+  {
+    "id": "pixel_art_16bit",
+    "name": "16-Bit Scenic Pixel Art",
+    "suffix": "detailed 16-bit pixel art landscape illustration, crisp pixel clusters, rich retro SNES-era color palette, dithering textures, charming miniature details, clean readable silhouettes"
+  },
+  {
+    "id": "panoramic_storybook",
+    "name": "Whimsical Storybook Illustration",
+    "suffix": "whimsical panoramic jigsaw puzzle illustration, elevated bird's-eye view, densely packed with tiny details, crisp ink outlines with warm luminous painterly shading, distinct color-coded zones"
+  },
+  {
+    "id": "tactile_gouache",
+    "name": "Cozy Gouache Painting",
+    "suffix": "hand-painted gouache illustration on textured watercolor paper, visible matte brushstrokes, warm cozy colors, rich folk-art storytelling, crisp readable shapes"
+  },
+  {
+    "id": "papercraft_diorama",
+    "name": "3D Papercraft Diorama",
+    "suffix": "intricate 3D layered cut-paper diorama art, stacked cardstock relief layers with soft drop shadows, vibrant contrasting colors, clean edges, studio lighting"
+  },
+  {
+    "id": "ligne_claire",
+    "name": "Crisp Ligne Claire Comic",
+    "suffix": "classic European ligne claire comic illustration, uniform crisp black ink linework, flat vibrant cel-shaded colors, meticulous architectural detail, clear visual separation"
+  },
+  {
+    "id": "claymation_miniature",
+    "name": "Handcrafted Clay Miniature",
+    "suffix": "tactile stop-motion claymation miniature set, sculpted polymer clay figures and buildings with subtle handcrafted textures, warm studio lighting, vibrant saturated colors"
+  },
+  {
+    "id": "stained_glass",
+    "name": "Luminous Stained Glass",
+    "suffix": "vibrant stained glass mosaic art style, bold dark lead outlines dividing shapes into jewel-toned glowing glass segments, bright sunlight backlighting, high contrast"
+  },
+  {
+    "id": "isometric_diorama",
+    "name": "Isometric Toy-World Art",
+    "suffix": "highly detailed isometric cutaway illustration, clean geometric precision, vibrant daylight shading, distinct color-coded roofs and pathways, charming miniature world aesthetic"
+  }
+]
