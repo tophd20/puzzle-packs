@@ -28,10 +28,47 @@ HEADERS = {"Authorization": f"Bearer {AI_TOKEN}"}
 BASE_DIR = Path("daily")
 
 
+def resolve_next_missing_date(today: datetime.date, max_years_ahead: int = 5) -> datetime.date:
+    """
+    Start at today (Asia/Manila) and check only the current year's manifest.
+    If every remaining day up to Dec 31 is already generated, check the next
+    year's manifest and repeat until a missing day is found.
+    """
+    candidate = today
+    start_year = candidate.year
+    manifest_dir = BASE_DIR / "manifest"
+
+    while candidate.year <= start_year + max_years_ahead:
+        current_year = candidate.year
+        manifest_file = manifest_dir / f"{current_year}.json"
+
+        if not manifest_file.exists():
+            return candidate
+
+        with open(manifest_file, "r", encoding="utf-8") as f:
+            manifest_data = json.load(f)
+
+        # Walk day by day within current_year only
+        while candidate.year == current_year:
+            if candidate.strftime("%Y-%m-%d") not in manifest_data:
+                return candidate
+            candidate += datetime.timedelta(days=1)
+
+        # Reached Jan 1 of (current_year + 1) because Dec 31 was already generated;
+        # loop repeats with (current_year + 1).json
+
+    raise RuntimeError(
+        f"No missing dates found within {max_years_ahead} years starting from {start_year}."
+    )
+
+
 def parse_target_dates(date_arg: str | None) -> list[datetime.date]:
     ph_tz = datetime.timezone(datetime.timedelta(hours=8))
     if not date_arg or not date_arg.strip():
-        return [datetime.datetime.now(ph_tz).date()]
+        today = datetime.datetime.now(ph_tz).date()
+        next_missing = resolve_next_missing_date(today)
+        print(f"[Auto] Resolved next missing date: {next_missing.isoformat()}")
+        return [next_missing]
 
     raw = date_arg.strip()
     if ".." in raw:
@@ -46,7 +83,7 @@ def parse_target_dates(date_arg: str | None) -> list[datetime.date]:
     return [datetime.date.fromisoformat(raw)]
 
 
-def generate_title(prompt_text: str, style: str, existing_titles: list[str]) -> str:
+def generate_title(prompt_text: str, scene: str,style: str, existing_titles: list[str]) -> str:
     llm_url = f"https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}/ai/run/@cf/meta/llama-3.1-8b-instruct"
     avoid_clause = ""
     if existing_titles:
@@ -115,7 +152,7 @@ def generate_for_date(target_date: datetime.date, s3_client, styles_list: list[d
     final_prompt = f"{scene_prompt}, {style_suffix}. {COMPOSITION_RULE}"
 
     existing_titles = [entry.get("title", "") for entry in manifest_data.values() if entry.get("title")]
-    puzzle_title = generate_title(scene_prompt, style_name, existing_titles)
+    puzzle_title = generate_title(scene_prompt, scene_name, style_name, existing_titles)
 
     print(f"[{date_str}] Title: {puzzle_title} | Scene: {scene_name} | Style: {style_name}")
 
