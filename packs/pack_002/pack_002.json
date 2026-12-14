@@ -2,57 +2,57 @@
   "schemaVersion": 1,
   "id": "pack_002",
   "version": 1,
-  "title": "Botanical Atelier",
-  "subtitle": "Sunlit conservatories and hand-thrown pottery.",
+  "title": "Whiskers & Wags",
+  "subtitle": "Charming adventures with playful pets.",
   "costCoins": 0,
   "puzzles": [
     {
-      "title": "Botanical Relief Tiles",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/01.jpg"
+      "title": "Sweet Treats And Paws",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/01.webp"
     },
     {
-      "title": "Morning Window Sill",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/02.jpg"
+      "title": "Sunny Studio Companion",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/02.webp"
     },
     {
-      "title": "Artisan Flower Market",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/03.jpg"
+      "title": "The Clockmaker And Cat",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/03.webp"
     },
     {
-      "title": "Ikebana Stoneware Bowls",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/04.jpg"
+      "title": "Rainy Library Nook",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/04.webp"
     },
     {
-      "title": "Sunlit Greenhouse Steps",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/05.jpg"
+      "title": "Sunny Greenhouse Naps",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/05.webp"
     },
     {
-      "title": "Terracotta Courtyard Wall",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/06.jpg"
+      "title": "Cozy Hearthside Afternoon",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/06.webp"
     },
     {
-      "title": "Walled Garden Fountain",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/07.jpg"
+      "title": "Snowy Village Bakery Delivery",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/07.webp"
     },
     {
-      "title": "Kintsugi & Autumn Pansies",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/08.jpg"
+      "title": "Golden Autumn Playtime",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/08.webp"
     },
     {
-      "title": "Sunlit Pottery Studio",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/09.jpg"
+      "title": "Paws By The Pier",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/09.webp"
     },
     {
-      "title": "Conservatory Reading Room",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/10.jpg"
+      "title": "Sunny Meadow Picnic",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/10.webp"
     },
     {
-      "title": "Glasshouse Mosaic Floor",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/11.jpg"
+      "title": "Sunny Kittens And Yarn",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/11.webp"
     },
     {
-      "title": "Courtyard Greenhouse",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/12.jpg"
+      "title": "Starlight Purrs At Midnight",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/12.webp"
     }
   ]
 }

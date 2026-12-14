@@ -2,56 +2,56 @@
   "schemaVersion": 1,
   "id": "pack_001",
   "version": 1,
-  "title": "Into the Woods",
-  "subtitle": "Beauty and tranquility of forest landscapes.",
+  "title": "Lost in the Crowd",
+  "subtitle": "• Spot tiny details in bustling worlds",
   "costCoins": 0,
   "puzzles": [
     {
-      "title": "Amber Conservatory",
+      "title": "Echoes Of Neon Time",
       "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/01.webp"
     },
     {
-      "title": "Lantern Canal at Dusk",
+      "title": "Cosmic Harbor Bazaar",
       "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/02.webp"
     },
     {
-      "title": "Porcelain Espresso Terrace",
+      "title": "Echoes Of Chivalry",
       "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/03.webp"
     },
     {
-      "title": "Amber Conservatory",
+      "title": "Summer Solstice Symphony",
       "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/04.webp"
     },
     {
-      "title": "Lantern Canal at Dusk",
+      "title": "Echoes Of Time",
       "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/05.webp"
     },
     {
-      "title": "Porcelain Espresso Terrace",
+      "title": "Echoes of Primordial Dawn",
       "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/06.webp"
     },
     {
-      "title": "Amber Conservatory",
+      "title": "Workshop of Wonder",
       "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/07.webp"
     },
     {
-      "title": "Lantern Canal at Dusk",
+      "title": "Neon Alleyway Labyrinth",
       "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/08.webp"
     },
     {
-      "title": "Porcelain Espresso Terrace",
+      "title": "Library of Whispered Spells",
       "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/09.webp"
     },
     {
-      "title": "Amber Conservatory",
+      "title": "Monsters Winter Wonderland",
       "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/10.webp"
     },
     {
-      "title": "Lantern Canal at Dusk",
+      "title": "Cathedral of Steam And Sky",
       "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/11.webp"
     },
     {
-      "title": "Porcelain Espresso Terrace",
+      "title": "Symphony Of Sunken Hulls",
       "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_001/images/12.webp"
     }
   ]
