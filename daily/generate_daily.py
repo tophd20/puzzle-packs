@@ -127,7 +127,7 @@ def generate_for_date(target_date: datetime.date, s3_client, styles_list: list[d
         "height": (None, "1080"),
     }
 
-    res = requests.post(ai_url, headers=headers, files=form_data, timeout=90)
+    res = requests.post(ai_url, headers=HEADERS, files=form_data, timeout=90)
     if not res.ok:
         print("Cloudflare error response:", res.text)
     res.raise_for_status()
