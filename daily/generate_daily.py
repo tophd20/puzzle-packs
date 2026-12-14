@@ -47,7 +47,7 @@ def parse_target_dates(date_arg: str | None) -> list[datetime.date]:
 
 
 def generate_title(scene: str, prompt_text: str, style: str, existing_titles: list[str]) -> str:
-    llm_url = f"https://cloudflare.com{ACCOUNT_ID}/ai/run/@cf/meta/llama-3.1-8b-instruct"
+    llm_url = f"https://cloudflare.com/{ACCOUNT_ID}/ai/run/@cf/meta/llama-3.1-8b-instruct"
     avoid_clause = ""
     if existing_titles:
         recent = ", ".join(existing_titles[-25:])
@@ -120,7 +120,7 @@ def generate_for_date(target_date: datetime.date, s3_client, styles_list: list[d
     print(f"[{date_str}] Title: {puzzle_title} | Scene: {scene_name} | Style: {style_name}")
 
     # Generate image via Cloudflare Workers AI (Flux-1-Schnell at 1344x768)
-    ai_url = f"https://cloudflare.com{ACCOUNT_ID}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+    ai_url = f"https://cloudflare.com/{ACCOUNT_ID}/ai/run/@cf/black-forest-labs/flux-1-schnell"
     payload = {
         "prompt": final_prompt,
         "width": 1344,
