@@ -46,8 +46,8 @@ def parse_target_dates(date_arg: str | None) -> list[datetime.date]:
     return [datetime.date.fromisoformat(raw)]
 
 
-def generate_title(scene: str, prompt_text: str, style: str, existing_titles: list[str]) -> str:
-    llm_url = f"https://cloudflare.com/{ACCOUNT_ID}/ai/run/@cf/meta/llama-3.1-8b-instruct"
+def generate_title(prompt_text: str, style: str, existing_titles: list[str]) -> str:
+    llm_url = f"https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}/ai/run/@cf/meta/llama-3.1-8b-instruct"
     avoid_clause = ""
     if existing_titles:
         recent = ", ".join(existing_titles[-25:])
@@ -59,13 +59,13 @@ def generate_title(scene: str, prompt_text: str, style: str, existing_titles: li
                 "role": "system",
                 "content": (
                     "You name artwork for a cozy craft-atelier jigsaw puzzle app. "
-                    "Return ONLY a short, poetic 2-to-4-word title in Title Case. "
+                    "Return ONLY a short, poetic 1-to-4-word title in Title Case. "
                     "No quotes, no punctuation, no explanation."
                 ),
             },
             {
                 "role": "user",
-                "content": f"Scene: {scene}\nDetails: {prompt_text}\nArt Style: {style}{avoid_clause}",
+                "content": f"Details: {prompt_text}\nArt Style: {style}{avoid_clause}",
             },
         ],
         "max_tokens": 20,
@@ -115,12 +115,12 @@ def generate_for_date(target_date: datetime.date, s3_client, styles_list: list[d
     final_prompt = f"{scene_prompt}, {style_suffix}. {COMPOSITION_RULE}"
 
     existing_titles = [entry.get("title", "") for entry in manifest_data.values() if entry.get("title")]
-    puzzle_title = generate_title(scene_name, scene_prompt, style_name, existing_titles)
+    puzzle_title = generate_title(scene_prompt, style_name, existing_titles)
 
     print(f"[{date_str}] Title: {puzzle_title} | Scene: {scene_name} | Style: {style_name}")
 
     # Generate image via Cloudflare Workers AI (Flux-1-Schnell at 1344x768)
-    ai_url = f"https://cloudflare.com/{ACCOUNT_ID}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+    ai_url = f"https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}/ai/run/@cf/black-forest-labs/flux-1-schnell"
     payload = {
         "prompt": final_prompt,
         "width": 1344,
