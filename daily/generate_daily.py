@@ -119,27 +119,29 @@ def generate_for_date(target_date: datetime.date, s3_client, styles_list: list[d
 
     print(f"[{date_str}] Title: {puzzle_title} | Scene: {scene_name} | Style: {style_name}")
 
-    # Generate image via Cloudflare Workers AI (Flux-1-Schnell at 1344x768)
-    ai_url = f"https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}/ai/run/@cf/black-forest-labs/flux-1-schnell"
-    payload = {
-        "prompt": final_prompt,
-        "width": 1344,
-        "height": 768,
-        "num_steps": 4,
+    # Generate native 1920x1080 image via Cloudflare Workers AI (FLUX.2 Klein 4B)
+    ai_url = f"https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}/ai/run/@cf/black-forest-labs/flux-2-klein-4b"
+    form_data = {
+        "prompt": (None, final_prompt),
+        "width": (None, "1920"),
+        "height": (None, "1080"),
     }
 
-    res = requests.post(ai_url, headers=HEADERS, json=payload, timeout=90)
+    res = requests.post(ai_url, headers=headers, files=form_data, timeout=90)
+    if not res.ok:
+        print("Cloudflare error response:", res.text)
     res.raise_for_status()
 
     image_b64 = res.json()["result"]["image"]
     img_bytes = base64.b64decode(image_b64)
 
-    # Upscale to exact 1920x1080 with Lanczos + UnsharpMask and encode as WebP
-    img = Image.open(io.BytesIO(img_bytes)).convert("RGB")
-    img_1080p = img.resize((1920, 1080), Image.Resampling.LANCZOS)
-    img_1080p = img_1080p.filter(
-        ImageFilter.UnsharpMask(radius=1.0, percent=75, threshold=3)
-    )
+    # Encode directly to WebP (already 1920x1080!)
+    img_1080p = Image.open(io.BytesIO(img_bytes)).convert("RGB")
+    if img_1080p.size != (1920, 1080):
+        img_1080p = img_1080p.resize((1920, 1080), Image.Resampling.LANCZOS)
+        img_1080p = img_1080p.filter(
+            ImageFilter.UnsharpMask(radius=1.0, percent=75, threshold=3)
+        )
 
     webp_buffer = io.BytesIO()
     img_1080p.save(webp_buffer, format="WEBP", quality=88, method=6)
