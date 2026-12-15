@@ -18,10 +18,12 @@ R2_SECRET_KEY = os.environ["R2_SECRET_ACCESS_KEY"]
 BUCKET_NAME = os.environ["R2_BUCKET_NAME"]
 
 COMPOSITION_RULE = (
-    "Edge-to-edge composition with rich textures and visual landmarks; avoid"
-    " flat, uniform solid-color blocks—any open or uncluttered areas must"
-    " feature noticeable tonal gradients, lighting falloff, or subtle surface"
-    " variation."
+    "Full-bleed, edge-to-edge composition extending completely to all four"
+    " edges of the frame with zero white borders, margins, frames, or"
+    " letterboxing. Rich textures and distinct visual landmarks throughout;"
+    " avoid flat, uniform solid-color blocks—any open or uncluttered areas"
+    " must feature noticeable tonal gradients, lighting falloff, or subtle"
+    " surface variation."
 )
 
 HEADERS = {"Authorization": f"Bearer {AI_TOKEN}"}
