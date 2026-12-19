@@ -2,7 +2,7 @@
   {
     "id": "stardew_valley",
     "name": "Cozy Pixel RPG",
-    "prompt": "Cozy 16-bit indie farming RPG pixel art in a top-down three-quarter perspective, crisp pixel clusters with warm golden-hour sunlight and hand-dithered shading. Rustic countryside aesthetic with textured cobblestone paths, weathered wooden fences, timber-framed cottages with warm glowing windows, lanterns, planter boxes, and lush layered foliage. Rich surface micro-textures, dappled tree shadows, and warm tonal gradients across open ground, full-bleed edge-to-edge composition filling the entire frame"
+    "suffix": "Cozy 16-bit indie farming RPG pixel art in a top-down three-quarter perspective, crisp pixel clusters with warm golden-hour sunlight and hand-dithered shading. Rustic countryside aesthetic with textured cobblestone paths, weathered wooden fences, timber-framed cottages with warm glowing windows, lanterns, planter boxes, and lush layered foliage. Rich surface micro-textures, dappled tree shadows, and warm tonal gradients across open ground, full-bleed edge-to-edge composition filling the entire frame"
   },
   {
     "id": "terraria_sandbox",
