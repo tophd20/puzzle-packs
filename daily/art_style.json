@@ -1,5 +1,15 @@
 [
   {
+    "id": "stardew_valley",
+    "name": "Cozy Pixel RPG",
+    "prompt": "Cozy 16-bit indie farming RPG pixel art in a top-down three-quarter perspective, crisp pixel clusters with warm golden-hour sunlight and hand-dithered shading. Rustic countryside aesthetic with textured cobblestone paths, weathered wooden fences, timber-framed cottages with warm glowing windows, lanterns, planter boxes, and lush layered foliage. Rich surface micro-textures, dappled tree shadows, and warm tonal gradients across open ground, full-bleed edge-to-edge composition filling the entire frame"
+  },
+  {
+    "id": "terraria_sandbox",
+    "name": "2D Terraria Sandbox Pixel Art",
+    "suffix": "Authentic 2D side-scrolling sandbox game pixel art, chunky 16-bit pixel grid with large visible square pixels and zero anti-aliasing. Terrain and underground caverns built strictly from jagged, stair-stepped square grid tiles of grass, dirt, and dark stone with visible tile seams and glowing ore veins. Flat 2D cross-section wooden NPC house with 1-tile-thick walls, wooden platforms, chunky doors, workbenches, and flickering wall torches. Stepped pixelated sky bands with blocky pixel clouds and layered parallax mountains. Full-bleed edge-to-edge composition filling 100% of the canvas with no black borders, no frames, and no smooth airbrushed gradients."
+  },
+  {
     "id": "pixel_art_16bit",
     "name": "16-Bit Scenic Pixel Art",
     "suffix": "detailed 16-bit pixel art landscape illustration, crisp pixel clusters, rich retro SNES-era color palette, dithering textures, charming miniature details, clean readable silhouettes"
@@ -38,11 +48,6 @@
     "id": "isometric_diorama",
     "name": "Isometric Toy-World Art",
     "suffix": "continuous sprawling isometric landscape illustration extending past all four edges, clean geometric precision, vibrant daylight shading, distinct color-coded roofs, lush terrain, and busy pathways, charming toy-world aesthetic"
-  },
-  {
-    "id": "terraria_sandbox",
-    "name": "2D Terraria Sandbox Pixel Art",
-    "suffix": "detailed 2D side-view sandbox pixel art world inspired by Terraria, crisp 16-bit pixel sprites with dark outlines, layered cross-section of lush surface terrain and deep glowing underground caverns, rich tile textures, luminous crystals and torches, multi-tonal atmospheric sky gradient with parallax clouds and distant hills"
   },
   {
     "id": "ukiyo_e_woodblock",
