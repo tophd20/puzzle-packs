@@ -151,7 +151,7 @@ def generate_for_date(target_date: datetime.date, s3_client, styles_list: list[d
     style_name = chosen_style.get("name", "Custom Style")
     style_suffix = chosen_style["suffix"]
 
-    final_prompt = f"{scene_prompt}, {style_suffix}. {COMPOSITION_RULE}"
+    final_prompt = f"{style_suffix.rstrip('.')}. Scene: {scene_prompt.rstrip('.')}. {COMPOSITION_RULE}"
 
     existing_titles = [entry.get("title", "") for entry in manifest_data.values() if entry.get("title")]
     puzzle_title = generate_title(scene_prompt, scene_name, style_name, existing_titles)
