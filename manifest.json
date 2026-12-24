@@ -20,6 +20,16 @@
       "id": "pack_004",
       "version": 1,
       "url": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_004/pack_004.json"
+    },
+    {
+      "id": "pack_005",
+      "version": 1,
+      "url": "https://jsdelivr.net/pack_005/pack_005.json"
+    },
+    {
+      "id": "pack_007",
+      "version": 1,
+      "url": "https://jsdelivr.net/pack_007/pack_007.json"
     }
   ]
 }

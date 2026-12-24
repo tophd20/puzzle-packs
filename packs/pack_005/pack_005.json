@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "pack_005",
+  "version": 1,
+  "title": "Frieren: Before the Journey's End",
+  "subtitle": "Step into a sunlit craft room where every interlocking piece weaves a cozy tale of glowing lanterns, gentle woodland magic, and heartwarming homecomings.",
+  "costCoins": 10000,
+  "puzzles": [
+    {
+      "title": "Whispering Starlight Shower",
+      "imageUrl": "https://jsdelivr.net/pack_005/images/01.webp"
+    },
+    {
+      "title": "Twilight Journey Companions",
+      "imageUrl": "https://jsdelivr.net/pack_005/images/02.webp"
+    },
+    {
+      "title": "Tangled Tales Under Sun",
+      "imageUrl": "https://jsdelivr.net/pack_005/images/03.webp"
+    },
+    {
+      "title": "Lantern Glow Gathering",
+      "imageUrl": "https://jsdelivr.net/pack_005/images/04.webp"
+    },
+    {
+      "title": "Lantern Festival Evening",
+      "imageUrl": "https://jsdelivr.net/pack_005/images/05.webp"
+    },
+    {
+      "title": "Sunlit Ancient Courtyard",
+      "imageUrl": "https://jsdelivr.net/pack_005/images/06.webp"
+    },
+    {
+      "title": "Warm Tavern Gathering",
+      "imageUrl": "https://jsdelivr.net/pack_005/images/07.webp"
+    },
+    {
+      "title": "Glow of Festival Nights",
+      "imageUrl": "https://jsdelivr.net/pack_005/images/08.webp"
+    },
+    {
+      "title": "Gentle Woodland Healing",
+      "imageUrl": "https://jsdelivr.net/pack_005/images/09.webp"
+    },
+    {
+      "title": "Tears in the Sunlight",
+      "imageUrl": "https://jsdelivr.net/pack_005/images/10.webp"
+    },
+    {
+      "title": "Dancing Among Petals",
+      "imageUrl": "https://jsdelivr.net/pack_005/images/11.webp"
+    },
+    {
+      "title": "Heroic Welcome Home",
+      "imageUrl": "https://jsdelivr.net/pack_005/images/12.webp"
+    }
+  ]
+}

@@ -7,52 +7,52 @@
   "costCoins": 0,
   "puzzles": [
     {
-      "title": "Sweet Treats And Paws",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/01.webp"
+      "title": "Morning Bread And Blooms",
+      "imageUrl": "https://jsdelivr.net/pack_002/images/01.webp"
     },
     {
-      "title": "Sunny Studio Companion",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/02.webp"
+      "title": "Cabin Hearth Companions",
+      "imageUrl": "https://jsdelivr.net/pack_002/images/02.webp"
     },
     {
-      "title": "The Clockmaker And Cat",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/03.webp"
+      "title": "Sunlit Studio Companion",
+      "imageUrl": "https://jsdelivr.net/pack_002/images/03.webp"
     },
     {
-      "title": "Rainy Library Nook",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/04.webp"
+      "title": "Rainy Day Nook",
+      "imageUrl": "https://jsdelivr.net/pack_002/images/04.webp"
     },
     {
-      "title": "Sunny Greenhouse Naps",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/05.webp"
+      "title": "Autumn Hearthside Snooze",
+      "imageUrl": "https://jsdelivr.net/pack_002/images/05.webp"
     },
     {
-      "title": "Cozy Hearthside Afternoon",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/06.webp"
-    },
-    {
-      "title": "Snowy Village Bakery Delivery",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/07.webp"
-    },
-    {
-      "title": "Golden Autumn Playtime",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/08.webp"
+      "title": "Winter Bakery Delivery",
+      "imageUrl": "https://jsdelivr.net/pack_002/images/06.webp"
     },
     {
       "title": "Paws By The Pier",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/09.webp"
+      "imageUrl": "https://jsdelivr.net/pack_002/images/07.webp"
     },
     {
-      "title": "Sunny Meadow Picnic",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/10.webp"
+      "title": "Golden Meadow Picnic",
+      "imageUrl": "https://jsdelivr.net/pack_002/images/08.webp"
     },
     {
-      "title": "Sunny Kittens And Yarn",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/11.webp"
+      "title": "Kittens And Cozy Yarn",
+      "imageUrl": "https://jsdelivr.net/pack_002/images/09.webp"
     },
     {
-      "title": "Starlight Purrs At Midnight",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/tophd20/puzzle-packs@main/packs/pack_002/images/12.webp"
+      "title": "Sunny Greenhouse Naps",
+      "imageUrl": "https://jsdelivr.net/pack_002/images/10.webp"
+    },
+    {
+      "title": "Coastal Sunset Friends",
+      "imageUrl": "https://jsdelivr.net/pack_002/images/11.webp"
+    },
+    {
+      "title": "Paws At The Bakery",
+      "imageUrl": "https://jsdelivr.net/pack_002/images/12.webp"
     }
   ]
 }

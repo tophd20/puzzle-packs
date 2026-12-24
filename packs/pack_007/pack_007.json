@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "pack_007",
+  "version": 1,
+  "title": "Sanctuary Corners",
+  "subtitle": "Piece together a comforting collection of dreamlike hideaways and handcrafted havens designed to warm the heart and soothe the soul.",
+  "costCoins": 10000,
+  "puzzles": [
+    {
+      "title": "Cozy Seaside Hideaway",
+      "imageUrl": "https://jsdelivr.net/pack_007/images/01.webp"
+    },
+    {
+      "title": "Stitched Realm Castle Sanctuary",
+      "imageUrl": "https://jsdelivr.net/pack_007/images/02.webp"
+    },
+    {
+      "title": "Golden Pagoda Haven",
+      "imageUrl": "https://jsdelivr.net/pack_007/images/03.webp"
+    },
+    {
+      "title": "Glasshouse Sanctuary By The Lake",
+      "imageUrl": "https://jsdelivr.net/pack_007/images/04.webp"
+    },
+    {
+      "title": "Cozy Earthbound Home",
+      "imageUrl": "https://jsdelivr.net/pack_007/images/05.webp"
+    },
+    {
+      "title": "Winter Hearth Manor",
+      "imageUrl": "https://jsdelivr.net/pack_007/images/06.webp"
+    },
+    {
+      "title": "Wandering Hearthstone Workshop",
+      "imageUrl": "https://jsdelivr.net/pack_007/images/07.webp"
+    },
+    {
+      "title": "Cherry Blossom Haven",
+      "imageUrl": "https://jsdelivr.net/pack_007/images/08.webp"
+    },
+    {
+      "title": "Cozy Lakeside Manor",
+      "imageUrl": "https://jsdelivr.net/pack_007/images/09.webp"
+    },
+    {
+      "title": "Sunlit Pirate Haven",
+      "imageUrl": "https://jsdelivr.net/pack_007/images/10.webp"
+    },
+    {
+      "title": "Cozy Artisan Homestead",
+      "imageUrl": "https://jsdelivr.net/pack_007/images/11.webp"
+    },
+    {
+      "title": "Crystal Grotto Haven",
+      "imageUrl": "https://jsdelivr.net/pack_007/images/12.webp"
+    }
+  ]
+}
